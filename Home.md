@@ -20,6 +20,18 @@ When enabled, signals with an attached routing restriction program are shown wit
 
 ![Restricted signals](restricted.png)
 
+### Signal aspect sequence
+
+This sets the sequence of aspects used.
+
+![3 aspect](3-aspect.png)![4 aspect British](4-aspect-british.png)![4 aspect Japanese](4-aspect-japanese.png)
+
+When using the "Realistic train braking is aspect limited" setting, the distance that the train "driver" can determine from the signal depends on whether 3 or 4 aspect signalling is being used.
+* 3 aspect signalling: Up to 2 signal blocks.
+* 4 aspect signalling: Up to 3 signal blocks.
+
+(If using [extra signal types](#extra-signal-types), see below for further details on how far ahead the train "driver" can "see").
+
 ## Extra signal types
 
 ### Shunt
