@@ -14,6 +14,12 @@ Two different sets of graphics are available for normal block signals:
 
 Short PBS signals are not available when using "New" block signals, because these use the same graphics.
 
+### Show routing restrictions
+
+When enabled, signals with an attached routing restriction program are shown with a blue signal post.
+
+![Restricted signals](restricted.png)
+
 ## Extra signal types
 
 ### Shunt
