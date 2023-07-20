@@ -32,6 +32,18 @@ When using the "Realistic train braking is aspect limited" setting, the distance
 
 (If using [extra signal types](#extra-signal-types), see below for further details on how far ahead the train "driver" can "see").
 
+### PBS signal height
+
+Two different heights of PBS signal are available.
+
+The short PBS signals are only available when the block signal style parameter is set to Traditional.
+
+* Normal: Always use the normal size PBS signal graphics.
+* Depending on available vertical clearance: Use short PBS signal graphics when the signal is under a low bridge, otherwise use the normal size graphics.
+* Short: Always use the short PBS signal graphics.
+
+![PBS signal height when using: Depending on available vertical clearance](pbs-signal-height.png)
+
 ## Extra signal types
 
 ### Shunt
