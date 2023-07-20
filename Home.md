@@ -2,6 +2,17 @@
 
 ![Sample image](sample-image.png)
 
+Multi-aspect signals requires that [realistic train braking is enabled](https://github.com/JGRennison/OpenTTD-patches/wiki/Realistic-braking).
+
+## GRF parameters
+
+### Block signal style
+
+Two different sets of graphics are available for normal block signals:
+
+![Block signal: Traditional](block-traditional.png)![Block signal: New](block-new.png)
+
+Short PBS signals are not available when using "New" block signals, because these use the same graphics.
 
 ## Extra signal types
 
