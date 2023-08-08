@@ -52,7 +52,7 @@ The short PBS signals are only available when the block signal style parameter i
 
 A shunt signal is a small signal usually mounted on the ground which either displays two horizontal red lights, or two diagonal white lights.
 
-In real life these are mainly used for sidings/yards/shunting, or for permissive moves (where more than one train is a section at once).  
+In real life these are mainly used for sidings/yards/shunting, or for permissive moves (where more than one train is in a section at once).  
 The latter isn't supported by OpenTTD.
 
 In game they are mostly useful as eye-candy/variety.
