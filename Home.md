@@ -83,7 +83,7 @@ This is mainly useful for signal layouts intended for reversing.
 
 Combined normal/shunt signals can display either a normal aspect, or a shunt aspect.
 
-In real life these are mainly used for when both normal and shunt routes start from the same signal, or for permissive moves (where more than one train is a section at once).  
+In real life these are mainly used for when both normal and shunt routes start from the same signal, or for permissive moves (where more than one train is in a section at once).  
 The latter is not supported by OpenTTD.
 
 When displaying a shunt aspect, prior multi-aspect signals treat the signal as red (i.e. a prior multi-aspect signal would display yellow, not double-yellow in UK 4-aspect mode).
